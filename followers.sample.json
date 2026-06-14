@@ -1,0 +1,14 @@
+[
+  {
+    "username": "example_id_1",
+    "name": "표시이름(선택)",
+    "followers": 1234,
+    "posts": 56,
+    "bio": "본인이 공개한 바이오 텍스트 — 태그 분류에 사용 (선택)",
+    "post_url": "https://www.instagram.com/p/PUBLIC_POST_ID/  (공식 임베드용 공개 게시물, 선택)"
+  },
+  {
+    "username": "example_id_2",
+    "bio": "한강 러닝크루 / 매일 오운완 #러닝"
+  }
+]

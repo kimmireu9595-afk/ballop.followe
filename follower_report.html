@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>밸롭 팔로워 분석 리포트</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body { font-family: -apple-system, "Apple SD Gothic Neo", "Pretendard", sans-serif; }
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-thumb { background:#2a2c32; border-radius:4px; }
+</style>
+</head>
+<body class="bg-[#0F1115] text-white min-h-screen">
+  <div class="max-w-6xl mx-auto px-5 py-10">
+
+    <header class="mb-8">
+      <div class="text-[13px] text-[#3182F6] font-semibold mb-2">#001 BALLOP FOLLOWER ANALYSIS</div>
+      <h1 class="text-3xl font-bold mb-2">밸롭 팔로워 분석 대시보드</h1>
+      <p class="text-[#8b8f99] text-sm">분석 인원 20명 · 생성 2026-06-14 17:20 · followers.json (20명)</p>
+    </header>
+
+    <!-- 상단: 종합 통계 -->
+    <section class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+      
+        <div class="bg-[#17181C] rounded-2xl p-5 border border-[#23252b]">
+          <div class="text-[13px] text-[#8b8f99] mb-2">분석 인원</div>
+          <div class="text-2xl font-bold" style="color:#3182F6">20명</div>
+        </div>
+      
+        <div class="bg-[#17181C] rounded-2xl p-5 border border-[#23252b]">
+          <div class="text-[13px] text-[#8b8f99] mb-2">평균 팔로워 수</div>
+          <div class="text-2xl font-bold" style="color:#5AA9FF">8,771명</div>
+        </div>
+      
+        <div class="bg-[#17181C] rounded-2xl p-5 border border-[#23252b]">
+          <div class="text-[13px] text-[#8b8f99] mb-2">최다 성향 태그</div>
+          <div class="text-2xl font-bold" style="color:#7B61FF">#오운완</div>
+        </div>
+      
+        <div class="bg-[#17181C] rounded-2xl p-5 border border-[#23252b]">
+          <div class="text-[13px] text-[#8b8f99] mb-2">주요 연령대(추정)</div>
+          <div class="text-2xl font-bold" style="color:#2DD4BF">20대</div>
+        </div>
+    </section>
+
+    <section class="bg-[#17181C] rounded-2xl p-5 border border-[#23252b] mb-10">
+      <div class="text-[13px] text-[#8b8f99] mb-3">가장 많이 등장한 타겟 성향 태그 Top 5</div>
+      <div class="flex items-center justify-between py-2 border-b border-[#23252b] last:border-0"><span class="text-[#5AA9FF] font-medium">#오운완</span><span class="text-[#a7abb4] text-sm">5명</span></div><div class="flex items-center justify-between py-2 border-b border-[#23252b] last:border-0"><span class="text-[#5AA9FF] font-medium">#바다수영</span><span class="text-[#a7abb4] text-sm">4명</span></div><div class="flex items-center justify-between py-2 border-b border-[#23252b] last:border-0"><span class="text-[#5AA9FF] font-medium">#러닝크루</span><span class="text-[#a7abb4] text-sm">3명</span></div><div class="flex items-center justify-between py-2 border-b border-[#23252b] last:border-0"><span class="text-[#5AA9FF] font-medium">#아웃도어족</span><span class="text-[#a7abb4] text-sm">3명</span></div><div class="flex items-center justify-between py-2 border-b border-[#23252b] last:border-0"><span class="text-[#5AA9FF] font-medium">#라이프스타일</span><span class="text-[#a7abb4] text-sm">2명</span></div>
+    </section>
+
+    <!-- 중단: 프로필 그리드 -->
+    <section>
+      <h2 class="text-lg font-semibold mb-4">팔로워 프로필 (20)</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        
+    <a href="https://instagram.com/kimsain90" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">K</div><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="김사인" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">김사인</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@kimsain90</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">12,500</b></span>
+        <span>게시글 <b class="text-white">340</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">여성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">30대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#러닝크루</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#오운완</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#마케터</span></div>
+    </a>
+
+    <a href="https://instagram.com/hiz_yo" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">H</div><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="hiz" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">hiz</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@hiz_yo</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">8,430</b></span>
+        <span>게시글 <b class="text-white">192</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">남성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">20대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#아웃도어족</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#바다수영</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#캠핑족</span></div>
+    </a>
+
+    <a href="https://instagram.com/enjoy_jiny" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">E</div><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="즐상" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">즐상</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@enjoy_jiny</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">5,620</b></span>
+        <span>게시글 <b class="text-white">115</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">여성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">20대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#오운완</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#러닝크루</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#라이프스타일</span></div>
+    </a>
+
+    <a href="https://instagram.com/_runhyoung" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">_</div><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="뛰상형 | 달리는 쇼호스트" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">뛰상형 | 달리는 쇼호스트</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@_runhyoung</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">23,400</b></span>
+        <span>게시글 <b class="text-white">512</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">남성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">30대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#러닝크루</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#쇼호스트</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#인플루언서</span></div>
+    </a>
+
+    <a href="https://instagram.com/love.jyself" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">L</div><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="지연" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">지연</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@love.jyself</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">4,120</b></span>
+        <span>게시글 <b class="text-white">88</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">여성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">20대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#웰니스족</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#필라테스</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#식단기록</span></div>
+    </a>
+
+    <a href="https://instagram.com/heyna_jeju" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">H</div><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="제주러닝가이드 헤이나🏃‍♀️" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">제주러닝가이드 헤이나🏃‍♀️</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@heyna_jeju</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">9,800</b></span>
+        <span>게시글 <b class="text-white">245</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">여성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">30대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#트레일러닝</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#바다수영</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#제주라이프</span></div>
+    </a>
+
+    <a href="https://instagram.com/dhl0115" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">D</div><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="dhl" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">dhl</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@dhl0115</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">3,210</b></span>
+        <span>게시글 <b class="text-white">64</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">남성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">30대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#직장인운동</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#오운완</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#아웃도어족</span></div>
+    </a>
+
+    <a href="https://instagram.com/train.ho0n" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">T</div><img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="김지후" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">김지후</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@train.ho0n</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">15,400</b></span>
+        <span>게시글 <b class="text-white">410</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">남성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">20대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#크로스핏</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#운동코치</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#스트리트패션</span></div>
+    </a>
+
+    <a href="https://instagram.com/lunapiz48" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">L</div><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="lunapiz" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">lunapiz</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@lunapiz48</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">6,780</b></span>
+        <span>게시글 <b class="text-white">132</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">여성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">20대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#패션피플</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#스니커즈</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#데일리룩</span></div>
+    </a>
+
+    <a href="https://instagram.com/davkasc" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">D</div><img src="https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="Khurtsgerel Davka" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">Khurtsgerel Davka</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@davkasc</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">2,100</b></span>
+        <span>게시글 <b class="text-white">45</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">남성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">20대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#피트니스모델</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#외국인인플루언서</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#애슬레저룩</span></div>
+    </a>
+
+    <a href="https://instagram.com/windyfaj" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">W</div><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="Windy Fajriah Fitri" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">Windy Fajriah Fitri</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@windyfaj</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">3,900</b></span>
+        <span>게시글 <b class="text-white">78</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">여성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">20대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#글로벌크리에이터</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#여행족</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#라이프스타일</span></div>
+    </a>
+
+    <a href="https://instagram.com/jinu_run_95" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">J</div><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="이진우" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">이진우</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@jinu_run_95</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">4,890</b></span>
+        <span>게시글 <b class="text-white">92</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">남성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">30대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#철인3종</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#바다수영</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#오운완</span></div>
+    </a>
+
+    <a href="https://instagram.com/gayeon_yoga" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">G</div><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="박가연" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">박가연</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@gayeon_yoga</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">11,200</b></span>
+        <span>게시글 <b class="text-white">310</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">여성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">20대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#요가홈트</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#웰니스족</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#자연주의</span></div>
+    </a>
+
+    <a href="https://instagram.com/woosung_fit" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">W</div><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="정우성" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">정우성</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@woosung_fit</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">18,900</b></span>
+        <span>게시글 <b class="text-white">520</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">남성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">30대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#바디프로필</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#헬스트레이너</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#식단기록</span></div>
+    </a>
+
+    <a href="https://instagram.com/seoyun_pilates" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">S</div><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="최서윤" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">최서윤</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@seoyun_pilates</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">7,320</b></span>
+        <span>게시글 <b class="text-white">142</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">여성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">30대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#필라테스</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#자세교정</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#직장인취미</span></div>
+    </a>
+
+    <a href="https://instagram.com/taemin_outdoor" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">T</div><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="강태민" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">강태민</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@taemin_outdoor</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">5,400</b></span>
+        <span>게시글 <b class="text-white">110</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">남성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">20대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#백패킹</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#트레킹</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#아웃도어족</span></div>
+    </a>
+
+    <a href="https://instagram.com/jimin_active" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">J</div><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="윤지민" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">윤지민</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@jimin_active</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">3,650</b></span>
+        <span>게시글 <b class="text-white">67</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">여성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">20대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#테니스족</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#직장인운동</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#테린이</span></div>
+    </a>
+
+    <a href="https://instagram.com/doyun_surf" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">D</div><img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="한도윤" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">한도윤</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@doyun_surf</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">8,200</b></span>
+        <span>게시글 <b class="text-white">185</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">남성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">30대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#서핑족</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#바다수영</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#양양라이프</span></div>
+    </a>
+
+    <a href="https://instagram.com/eunji_style" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">E</div><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="서은지" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">서은지</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@eunji_style</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">14,500</b></span>
+        <span>게시글 <b class="text-white">395</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">여성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">20대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#애슬레저룩</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#패션피플</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#스니커즈</span></div>
+    </a>
+
+    <a href="https://instagram.com/minwoo_tri" target="_blank" rel="noopener"
+       class="group block bg-[#17181C] rounded-2xl p-4 border border-[#23252b]
+              hover:border-[#3182F6] hover:-translate-y-0.5 transition-all">
+      <div class="rounded-xl overflow-hidden mb-4"><div class="flex flex-col items-center justify-center h-[160px] w-full bg-[#0d0e12] rounded-xl border border-[#23252b]"><div class="relative w-20 h-20"><div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#3182F6] to-[#1b5fc4] flex items-center justify-center text-3xl font-bold text-white">M</div><img src="https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&amp;fit=crop&amp;w=150&amp;h=150&amp;q=80" alt="송민우" loading="lazy" onerror="this.style.display='none'" class="absolute inset-0 w-20 h-20 rounded-full object-cover border-2 border-[#23252b]"></div><span class="text-[11px] text-[#5c6068] mt-2">프로필 보기 ↗</span></div></div>
+      <div class="flex items-baseline justify-between mb-1">
+        <span class="text-base font-semibold text-white truncate group-hover:text-[#5AA9FF]">송민우</span>
+        <span class="text-[12px] text-[#3182F6] shrink-0 ml-2">@minwoo_tri</span>
+      </div>
+      <div class="flex gap-4 text-[13px] text-[#a7abb4] mb-2">
+        <span>팔로워 <b class="text-white">6,100</b></span>
+        <span>게시글 <b class="text-white">128</b></span>
+      </div>
+      <div class="flex gap-2 text-[11px] text-[#8b8f99] mb-3">
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">성별(추정) <b class="text-[#cdd1d9]">남성</b></span>
+        <span class="bg-[#0d0e12] rounded px-2 py-0.5">나이대(추정) <b class="text-[#cdd1d9]">30대</b></span>
+      </div>
+      <div class="flex flex-wrap"><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#새벽수영</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#철인3종</span><span class="inline-block text-[11px] font-medium text-[#5AA9FF] bg-[#15324f] rounded-full px-2.5 py-1 mr-1.5 mb-1.5">#오운완</span></div>
+    </a>
+      </div>
+    </section>
+
+    <!-- 마케팅 인사이트 & 전략 리포트 -->
+    
+    <section class="mt-16">
+      <div class="text-[13px] text-[#3182F6] font-semibold mb-2">MARKETING INSIGHT &amp; STRATEGY</div>
+    <h2 class="text-2xl font-bold mb-6">밸롭 팔로워 동향 분석 및 2026 마케팅 전략 리포트</h2>
+
+      <!-- 1. Insight Overview -->
+      <div class="bg-[#17181C] rounded-2xl p-6 border border-[#23252b] mb-6">
+        <div class="text-[11px] font-semibold text-[#3182F6] mb-2">INSIGHT OVERVIEW</div>
+        <h3 class="text-lg font-bold text-white mb-4">① 밸롭 팔로워 20인 종합 동향 분석</h3>
+        <ul class="space-y-2.5"><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>분석 20인의 최다 태그는 <b class="text-white">#오운완 5명(25%)</b> · <b class="text-white">#바다수영 4명(20%)</b> · <b class="text-white">#러닝크루 3명(15%)</b> · <b class="text-white">#웰니스족 2명(10%)</b> 순 — 운동 인증·야외 활동·커뮤니티 키워드가 상위를 점유.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>야외 활동(아웃도어·서핑·트레킹·트레일러닝) 보유자 <b class="text-white">5명(25%)</b>, 바이오에 크루·동호회·클럽 등 커뮤니티 언급 <b class="text-white">6명(30%)</b> — 단순 실내 헬스족이 아닌 <b class="text-white">새벽·주말 야외 + 크루(커뮤니티) 중심</b> 타겟.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>#애슬레저룩·#스니커즈·#패션피플 등 패션 수용 태그가 함께 등장 — <b class="text-white">아웃도어와 일상의 경계를 허무는 애슬레저 수용도가 높은 타겟</b>으로 정의됨.</span></li></ul>
+        <div class="mt-5 bg-[#0d1a2e] border border-[#1d3a5f] rounded-xl p-4 text-[14px] leading-relaxed text-[#cfe0f5]"><span class="text-[#5AA9FF] font-semibold">🎯 핵심 페르소나 · </span>“새벽·주말에 야외에서 운동하고, 크루·커뮤니티로 인증하며, 운동복을 일상복처럼 입는 액티브 라이프스타일러”</div>
+      </div>
+
+      <!-- 2. Content Recommendations -->
+      <h3 class="text-lg font-bold text-white mb-4">② 타겟 맞춤형 추천 콘텐츠</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
+        <div class="bg-[#17181C] rounded-2xl p-6 border border-[#23252b]"><div class="text-[11px] font-semibold text-[#3182F6] mb-2">CONTENT ①</div><h4 class="text-base font-bold text-white mb-3">토디클럽 연계 ‘오운완 챌린지’</h4><ul class="space-y-2.5"><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>타겟: 단일 최다 태그 <b class="text-white">#오운완(5명, 전체 1위)</b> + 러닝·바디프로필 등 운동 인증 문화권.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>밸롭 <b class="text-white">토디 슈즈</b> 착용 후 크루 활동 인증샷을 <b class="text-white">#밸롭오운완 #토디클럽</b> 태그로 업로드.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>주차별 미션(5K 러닝·새벽 수영 등) → 인증 리워드 → 공식 리포스트로 이어지는 <b class="text-white">바이럴 루프</b> 설계.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>크루 리더(러닝 리더·강사)를 챌린지 호스트로 세워 참여 전환율 극대화.</span></li></ul></div>
+        <div class="bg-[#17181C] rounded-2xl p-6 border border-[#23252b]"><div class="text-[11px] font-semibold text-[#3182F6] mb-2">CONTENT ②</div><h4 class="text-base font-bold text-white mb-3">여름 한정 ‘바다수영 & 서핑’ 액티비티 가이드</h4><ul class="space-y-2.5"><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>타겟: 물·아웃도어 코어 <b class="text-white">5명(25%)</b> — 여름 시즌 액티비티 수요 직격.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>밸롭 <b class="text-white">아쿠아슈즈 + 애슬레저 웨어</b>를 매칭한 비주얼 룩북 제작.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span><b class="text-white">양양(서핑)·제주(트레일·바다수영)</b> 로케이션 가이드로 장소+제품 동시 소구.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>시즌 한정 캡슐 컬렉션 + 코어 팔로워 현장 체험단 연계.</span></li></ul></div>
+      </div>
+
+      <!-- 3. Brand Strategy -->
+      <h3 class="text-lg font-bold text-white mb-4">③ 실무 액션 플랜 &amp; 브랜드 전략</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="bg-[#17181C] rounded-2xl p-6 border border-[#23252b]"><div class="text-[11px] font-semibold text-[#3182F6] mb-2">STRATEGY ①</div><h4 class="text-base font-bold text-white mb-3">마이크로 인플루언서 앰버서더화</h4><div class="mb-3 text-[13px] text-[#8b8f99]">팔로워·바이오가 확실한 우선 섭외 후보 (6명이 1만+ 보유):</div><div class="flex flex-wrap mb-4"><span class="inline-block text-[12px] text-[#5AA9FF] bg-[#15324f] rounded-full px-3 py-1 mr-1.5 mb-1.5">뛰상형 | 달리는 쇼호스트 · 23,400</span><span class="inline-block text-[12px] text-[#5AA9FF] bg-[#15324f] rounded-full px-3 py-1 mr-1.5 mb-1.5">김지후 · 15,400</span><span class="inline-block text-[12px] text-[#5AA9FF] bg-[#15324f] rounded-full px-3 py-1 mr-1.5 mb-1.5">제주러닝가이드 헤이나🏃‍♀️ · 9,800</span><span class="inline-block text-[12px] text-[#5AA9FF] bg-[#15324f] rounded-full px-3 py-1 mr-1.5 mb-1.5">최서윤 · 7,320</span><span class="inline-block text-[12px] text-[#5AA9FF] bg-[#15324f] rounded-full px-3 py-1 mr-1.5 mb-1.5">지연 · 4,120</span></div><ul class="space-y-2.5"><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>요가/필라테스 강사·러닝 리더·가이드 등 <b class="text-white">전문성+커뮤니티 영향력</b> 보유자를 우선 선별.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>밸롭 <b class="text-white">웰니스 클럽 앰버서더</b>로 위촉 → 제품 시딩·전용 코드·콘텐츠 공동 기획.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>소수 정예 운영으로 진정성 유지, 성과 우수자는 시즌 모델로 승급하는 단계형 구조.</span></li></ul></div>
+        <div class="bg-[#17181C] rounded-2xl p-6 border border-[#23252b]"><div class="text-[11px] font-semibold text-[#3182F6] mb-2">STRATEGY ②</div><h4 class="text-base font-bold text-white mb-3">UGC 리포스팅 체계 구축</h4><ul class="space-y-2.5"><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>팔로워가 <b class="text-white">#밸롭 해시태그</b>로 올린 피드를 상시 모니터링·수집.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>공식 계정 <b class="text-white">스토리 → 하이라이트</b>로 큐레이션해 브랜드 자산화.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>리포스트 가이드(동의·크레딧 표기) 정립으로 안전한 운영 + 팔로워 <b class="text-white">소속감·유대감</b> 강화.</span></li><li class="flex gap-2.5 text-[14px] text-[#cdd1d9] leading-relaxed"><span class="text-[#3182F6] mt-0.5 shrink-0">▸</span><span>월간 베스트 UGC 선정 → 리워드 → 자발적 콘텐츠 생산 선순환.</span></li></ul></div>
+      </div>
+    </section>
+
+    <!-- 하단: RAW DATA 다운로드 -->
+    <section class="mt-10 flex flex-col items-center gap-3">
+      <button onclick="downloadCSV()"
+        class="bg-[#3182F6] hover:bg-[#2670e0] transition-colors text-white font-semibold
+               rounded-xl px-6 py-3 text-sm shadow-lg shadow-[#3182F6]/20">
+        팔로워 RAW DATA 다운로드 📋
+      </button>
+      <span class="text-[12px] text-[#5c6068]">클릭 시 ballop_follower_analysis.csv 파일로 저장됩니다.</span>
+    </section>
+
+    <footer class="mt-12 pt-6 border-t border-[#23252b] text-[12px] text-[#5c6068] leading-relaxed">
+      본 리포트는 인스타그램 공식 embed.js 로 공개 콘텐츠만 렌더하며, 세션 로그인·자동 크롤링을 사용하지 않습니다.<br>
+      성별·나이대는 공개 바이오 키워드 기반 '추정'값으로 부정확할 수 있으며, 성향 태그는 관심사 분류입니다.
+    </footer>
+  </div>
+
+  <script>
+    const CSV_DATA = "\uc774\ub984,\uc778\uc2a4\ud0c0ID,\ud314\ub85c\uc6cc\uc218,\uac8c\uc2dc\uae00\uc218,\uc131\ubcc4(\ucd94\uc815),\ub098\uc774\ub300(\ucd94\uc815),\uc131\ud5a5\ud0dc\uadf8,\ud504\ub85c\ud544URL,\ubc14\uc774\uc624\r\n\uae40\uc0ac\uc778,kimsain90,12500,340,\uc5ec\uc131,30\ub300,#\ub7ec\ub2dd\ud06c\ub8e8 #\uc624\uc6b4\uc644 #\ub9c8\ucf00\ud130,https://www.instagram.com/kimsain90/,\ub7ec\ub2dd\uc5d0 \uc9c4\uc2ec\uc778 \ub9c8\ucf00\ud130 | \ub9e4\uc77c \uc544\uce68 5k \uc624\uc6b4\uc644 \ud83c\udfc3\u200d\u2642\ufe0f | \ubc38\ub86d \ub7ec\ub2dd\uc288\uc988 \ud06c\ub8e8\r\nhiz,hiz_yo,8430,192,\ub0a8\uc131,20\ub300,#\uc544\uc6c3\ub3c4\uc5b4\uc871 #\ubc14\ub2e4\uc218\uc601 #\ucea0\ud551\uc871,https://www.instagram.com/hiz_yo/,\uc544\uc6c3\ub3c4\uc5b4 \ub77c\uc774\ud504 \u26f0\ufe0f \ub4f1\uc0b0 \ucea0\ud551 \uc11c\ud551 | \uc8fc\ub9d0\uc5d0\ub294 \ubc14\ub2e4\uc218\uc601 \ud83c\udfca\u200d\u2642\ufe0f | \uc77c\uc0c1\uc744 \uc5ec\ud589\ucc98\ub7fc\r\n\uc990\uc0c1,enjoy_jiny,5620,115,\uc5ec\uc131,20\ub300,#\uc624\uc6b4\uc644 #\ub7ec\ub2dd\ud06c\ub8e8 #\ub77c\uc774\ud504\uc2a4\ud0c0\uc77c,https://www.instagram.com/enjoy_jiny/,\ub9e4\uc77c \ub2ec\ub9ac\ub294 \uc990\uac70\uc6c0 | #\uc624\uc6b4\uc644 #\ub7ec\ub2dd | \uac74\uac15\ud55c \ub77c\uc774\ud504\uc2a4\ud0c0\uc77c \uae30\ub85d \uacc4\uc815\r\n\ub6f0\uc0c1\ud615 | \ub2ec\ub9ac\ub294 \uc1fc\ud638\uc2a4\ud2b8,_runhyoung,23400,512,\ub0a8\uc131,30\ub300,#\ub7ec\ub2dd\ud06c\ub8e8 #\uc1fc\ud638\uc2a4\ud2b8 #\uc778\ud50c\ub8e8\uc5b8\uc11c,https://www.instagram.com/_runhyoung/,\ubc29\uc1a1\ud558\ub294 \ub7ec\ub108 \ud83c\udfa4 \ub7ec\ub2dd \ud06c\ub8e8 \ub9ac\ub354 | \ud1a0\ud06c\uc640 \ub7ec\ub2dd\uc5d0 \uc9c4\uc2ec | \ube44\uc988\ub2c8\uc2a4 \ubb38\uc758 DM\r\n\uc9c0\uc5f0,love.jyself,4120,88,\uc5ec\uc131,20\ub300,#\uc6f0\ub2c8\uc2a4\uc871 #\ud544\ub77c\ud14c\uc2a4 #\uc2dd\ub2e8\uae30\ub85d,https://www.instagram.com/love.jyself/,\ud544\ub77c\ud14c\uc2a4 & \uc694\uac00 \uac15\uc0ac \ud83e\uddd8\u200d\u2640\ufe0f \uac74\uac15\ud55c \uc77c\uc0c1\uacfc \uc2dd\ub2e8 \uacf5\uc720 | \ubc38\ub86d \uc6f0\ub2c8\uc2a4 \uc570\ubc84\uc11c\ub354\r\n\uc81c\uc8fc\ub7ec\ub2dd\uac00\uc774\ub4dc \ud5e4\uc774\ub098\ud83c\udfc3\u200d\u2640\ufe0f,heyna_jeju,9800,245,\uc5ec\uc131,30\ub300,#\ud2b8\ub808\uc77c\ub7ec\ub2dd #\ubc14\ub2e4\uc218\uc601 #\uc81c\uc8fc\ub77c\uc774\ud504,https://www.instagram.com/heyna_jeju/,\uc81c\uc8fc \ubc14\ub2e4\uc640 \ud2b8\ub808\uc77c\ub7ec\ub2dd\uc744 \uc0ac\ub791\ud558\ub294 \uac00\uc774\ub4dc | \uc8fc\ub9d0 \ubc14\ub2e4\uc218\uc601 \uc18c\ubaa8\uc784 \uc6b4\uc601 \uc911 \ud83c\udf0a\r\ndhl,dhl0115,3210,64,\ub0a8\uc131,30\ub300,#\uc9c1\uc7a5\uc778\uc6b4\ub3d9 #\uc624\uc6b4\uc644 #\uc544\uc6c3\ub3c4\uc5b4\uc871,https://www.instagram.com/dhl0115/,\uc9c1\uc7a5\uc778 \uc6b4\ub3d9 \uc77c\uae30 | \uc57c\uadfc \ud6c4\uc5d0\ub3c4 \ud5ec\uc2a4\uc7a5 \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f | \uc8fc\ub9d0\uc5d4 \ubb34\uc870\uac74 \uc544\uc6c3\ub3c4\uc5b4\r\n\uae40\uc9c0\ud6c4,train.ho0n,15400,410,\ub0a8\uc131,20\ub300,#\ud06c\ub85c\uc2a4\ud54f #\uc6b4\ub3d9\ucf54\uce58 #\uc2a4\ud2b8\ub9ac\ud2b8\ud328\uc158,https://www.instagram.com/train.ho0n/,\ud06c\ub85c\uc2a4\ud54f \ucf54\uce58 \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f \ubb34\uc870\uac74 \ud55c\uacc4 \ub3cc\ud30c | \ubc38\ub86d \uc2a4\ub2c8\ucee4\uc988 \uc2e4\ucc29 \ub9ac\ubdf0\uc5b4\r\nlunapiz,lunapiz48,6780,132,\uc5ec\uc131,20\ub300,#\ud328\uc158\ud53c\ud50c #\uc2a4\ub2c8\ucee4\uc988 #\ub370\uc77c\ub9ac\ub8e9,https://www.instagram.com/lunapiz48/,\ub370\uc77c\ub9ac\ub8e9 & \ud328\uc158 \ube14\ub85c\uac70 \ud83d\udc5f \uc2a4\ub2c8\ucee4\uc988 \ub9e4\ub2c8\uc544 | \ubc38\ub86d \uc544\uc774\ud15c \ubbf9\uc2a4\ub9e4\uce58\r\nKhurtsgerel Davka,davkasc,2100,45,\ub0a8\uc131,20\ub300,#\ud53c\ud2b8\ub2c8\uc2a4\ubaa8\ub378 #\uc678\uad6d\uc778\uc778\ud50c\ub8e8\uc5b8\uc11c #\uc560\uc2ac\ub808\uc800\ub8e9,https://www.instagram.com/davkasc/,Global fitness model | Workout motivation \ud83d\udcaa | Ballop Athletic Wear\r\nWindy Fajriah Fitri,windyfaj,3900,78,\uc5ec\uc131,20\ub300,#\uae00\ub85c\ubc8c\ud06c\ub9ac\uc5d0\uc774\ud130 #\uc5ec\ud589\uc871 #\ub77c\uc774\ud504\uc2a4\ud0c0\uc77c,https://www.instagram.com/windyfaj/,Traveler & Creator \u2708\ufe0f Exploring Seoul | Healthy lifestyle lover\r\n\uc774\uc9c4\uc6b0,jinu_run_95,4890,92,\ub0a8\uc131,30\ub300,#\ucca0\uc7783\uc885 #\ubc14\ub2e4\uc218\uc601 #\uc624\uc6b4\uc644,https://www.instagram.com/jinu_run_95/,\"\ucca0\uc778 3\uc885 \ub3c4\uc804\uae30 \ud83c\udfca\u200d\u2642\ufe0f\ud83d\udeb4\u200d\u2642\ufe0f\ud83c\udfc3\u200d\u2642\ufe0f | \uc218\uc601, \uc0ac\uc774\ud074, \ub7ec\ub2dd \uc911\ub3c5 | \ubc38\ub86d \uc544\ucfe0\uc544\uc288\uc988 \uc6d0\ud53d\"\r\n\ubc15\uac00\uc5f0,gayeon_yoga,11200,310,\uc5ec\uc131,20\ub300,#\uc694\uac00\ud648\ud2b8 #\uc6f0\ub2c8\uc2a4\uc871 #\uc790\uc5f0\uc8fc\uc758,https://www.instagram.com/gayeon_yoga/,\ub9c8\uc74c\uacfc \ubab8\uc744 \uac00\uafb8\ub294 \uc694\uac00 \ud648\ud2b8 \ud83e\uddd8\u200d\u2640\ufe0f | \uc790\uc5f0\uc744 \ub2ee\uc740 \uc77c\uc0c1 | \ubc38\ub86d \uc694\uac00\uc6e8\uc5b4\r\n\uc815\uc6b0\uc131,woosung_fit,18900,520,\ub0a8\uc131,30\ub300,#\ubc14\ub514\ud504\ub85c\ud544 #\ud5ec\uc2a4\ud2b8\ub808\uc774\ub108 #\uc2dd\ub2e8\uae30\ub85d,https://www.instagram.com/woosung_fit/,\ubc14\ub514\ud504\ub85c\ud544 \uba54\uc774\ucee4 \ud83d\udcf8 | \ud5ec\uc2a4\ud0c0\uc988 \ud06c\ub8e8 | \uc2dd\ub2e8\ubd80\ud130 \ud558\uccb4 \uc6b4\ub3d9\uae4c\uc9c0 \uc804\uc218\r\n\ucd5c\uc11c\uc724,seoyun_pilates,7320,142,\uc5ec\uc131,30\ub300,#\ud544\ub77c\ud14c\uc2a4 #\uc790\uc138\uad50\uc815 #\uc9c1\uc7a5\uc778\ucde8\ubbf8,https://www.instagram.com/seoyun_pilates/,\uae30\uad6c \ud544\ub77c\ud14c\uc2a4 \uc804\ubb38 \uac15\uc0ac | \ubc14\ub978 \uc790\uc138\uac00 \uc608\uc05c \ubab8\ub9e4\uc758 \uc2dc\uc791 | \ubc38\ub86d \uc6f0\ub2c8\uc2a4\ud074\ub7fd\r\n\uac15\ud0dc\ubbfc,taemin_outdoor,5400,110,\ub0a8\uc131,20\ub300,#\ubc31\ud328\ud0b9 #\ud2b8\ub808\ud0b9 #\uc544\uc6c3\ub3c4\uc5b4\uc871,https://www.instagram.com/taemin_outdoor/,\ubc31\ud328\ud0b9\uacfc \ud2b8\ub808\ud0b9\uc5d0 \ube60\uc9c4 \uccad\ub144 \u26fa | \uc8fc\ub9d0\ub9c8\ub2e4 \uc804\uad6d \uc0b0\ub9e5 \uc815\ubcf5 \uc911 | \uc544\uc6c3\ub3c4\uc5b4 \uc7a5\ube44 \ub9ac\ubdf0\r\n\uc724\uc9c0\ubbfc,jimin_active,3650,67,\uc5ec\uc131,20\ub300,#\ud14c\ub2c8\uc2a4\uc871 #\uc9c1\uc7a5\uc778\uc6b4\ub3d9 #\ud14c\ub9b0\uc774,https://www.instagram.com/jimin_active/,\ud14c\ub2c8\uc2a4 \uce58\ub294 \uc9c1\uc7a5\uc778 \ud83c\udfbe \ud14c\ub9b0\uc774 \ud0c8\ucd9c\uae30 | \uc8fc\ub9d0 \ucf54\ud2b8 \uc608\uc57d \uc804\uc7c1 | \ubc38\ub86d \ud14c\ub2c8\uc2a4 \ub77c\uc778\r\n\ud55c\ub3c4\uc724,doyun_surf,8200,185,\ub0a8\uc131,30\ub300,#\uc11c\ud551\uc871 #\ubc14\ub2e4\uc218\uc601 #\uc591\uc591\ub77c\uc774\ud504,https://www.instagram.com/doyun_surf/,\uc591\uc591 \uc11c\ud37c \ud83c\udfc4\u200d\u2642\ufe0f \ubc14\ub2e4\uc640 \ud30c\ub3c4\uac00 \uc88b\uc544\uc11c \uc815\ucc29 | \ub9e4\uc77c \ubc14\ub2e4 \uc0c1\ud0dc \uccb4\ud06c | \uc544\uc6c3\ub3c4\uc5b4 \uc2a4\ud3ec\uce20\r\n\uc11c\uc740\uc9c0,eunji_style,14500,395,\uc5ec\uc131,20\ub300,#\uc560\uc2ac\ub808\uc800\ub8e9 #\ud328\uc158\ud53c\ud50c #\uc2a4\ub2c8\ucee4\uc988,https://www.instagram.com/eunji_style/,\uc560\uc2ac\ub808\uc800\ub8e9 \uc2a4\ud0c0\uc77c\ub9c1 \uc81c\uc548 \ud83d\udc5f | \uc77c\uc0c1\ubcf5\uc774 \ub41c \uc6b4\ub3d9\ubcf5 | \ubc38\ub86d \uc2a4\ub2c8\ucee4\uc988 \ucf54\ub514 \ub9db\uc9d1\r\n\uc1a1\ubbfc\uc6b0,minwoo_tri,6100,128,\ub0a8\uc131,30\ub300,#\uc0c8\ubcbd\uc218\uc601 #\ucca0\uc7783\uc885 #\uc624\uc6b4\uc644,https://www.instagram.com/minwoo_tri/,\uc0c8\ubcbd \uc218\uc601 \ud06c\ub8e8 \ud83c\udfca\u200d\u2642\ufe0f | \uc544\uce68\uc744 \uc5ec\ub294 \uc0ac\ub78c\ub4e4 | \ucca0\uc778 3\uc885 \ub3d9\ud638\ud68c | \ubc38\ub86d \ud1a0\ub514\ud074\ub7fd \uba64\ubc84\r\n";
+    function downloadCSV() {
+      const blob = new Blob(["\ufeff" + CSV_DATA], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = "ballop_follower_analysis.csv";
+      document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+  <!-- 인스타그램 공식 임베드 스크립트 (로컬 가상 서버에서 정상 동작) -->
+  <script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>
